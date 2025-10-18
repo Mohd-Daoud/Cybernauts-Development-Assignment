@@ -1,0 +1,36 @@
+package com.cybernauts.usernetwork.model;
+
+import jakarta.persistence.*;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.*;
+
+import org.hibernate.annotations.UpdateTimestamp;
+
+@Entity
+public class User {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private UUID id;
+
+    @Column(nullable = false)
+    private String username;
+
+    private int age;
+
+    @ElementCollection
+    private List<String> hobbies = new ArrayList<>();
+
+    @ElementCollection
+    private List<UUID> friends = new ArrayList<>();
+
+    @UpdateTimestamp
+    private LocalDateTime createdDateTime;
+
+    private double popularityScore;
+
+    
+   
+}

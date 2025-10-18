@@ -1,0 +1,43 @@
+.sidebar {
+  width: 250px;
+  padding: 10px;
+  background: #f4f4f4;
+  border-right: 1px solid #ddd;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.search {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 10px;
+}
+
+.hobbies-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.hobby-item {
+  background: white;
+  padding: 8px;
+  border: 1px solid #ccc;
+  cursor: grab;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.hobby-item:hover {
+  background: #e8f0fe;
+}
+
+.user-node {
+  background: #ffffff;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 4px;
+  min-height: 50px;
+}

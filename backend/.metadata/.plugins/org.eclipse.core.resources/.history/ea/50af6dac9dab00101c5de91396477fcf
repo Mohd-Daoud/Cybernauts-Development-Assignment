@@ -1,0 +1,5 @@
+package com.cybernauts.usernetwork.config;
+
+public class RedisConfig {
+
+}
